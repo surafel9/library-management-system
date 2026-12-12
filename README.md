@@ -18,8 +18,8 @@ A full-stack library management system for browsing books, managing a reading li
 
 ## Live URLs
 
-- **Frontend**: _Add your Vercel/Netlify URL after deploying_
-- **Backend API**: _Add your Render URL after deploying_
+- **Frontend**: [https://library-management-syste.vercel.app/](https://library-management-syste.vercel.app/)
+- **Backend API**: [https://library-management-system-rkxz.onrender.com](https://library-management-system-rkxz.onrender.com)
 
 ## Local Setup
 

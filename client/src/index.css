@@ -1209,3 +1209,35 @@ select {
   display: flex;
   gap: 8px;
 }
+
+/* UI Polish & Editorial Enhancements */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: rgba(250, 247, 242, 0.94);
+  backdrop-filter: blur(8px);
+}
+
+.book-card {
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: 0 10px 24px -12px rgba(24, 24, 27, 0.16);
+}
+
+.book-card-cover img {
+  transition: transform 0.25s ease;
+}
+
+.book-card:hover .book-card-cover img {
+  transform: scale(1.02);
+}
+
+.book-cover-plate {
+  background: linear-gradient(145deg, #f2ede4 0%, #e5dccb 100%);
+  border-bottom: 1px solid var(--border-hairline);
+}
