@@ -43,9 +43,9 @@ export default function Navbar() {
           >
             Space Booking
           </NavLink>
-          <span className="reading-list-badge" aria-label="Reading list count">
+          <Link to="/reading-list" className="reading-list-badge" aria-label="Reading list count">
             Reading List ({items.length})
-          </span>
+          </Link>
           {token ? (
             <button
               type="button"
