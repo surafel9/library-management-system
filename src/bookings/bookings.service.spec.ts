@@ -49,3 +49,4 @@ describe('BookingsService', () => {
     expect(mockPrisma.booking.create).toHaveBeenCalledTimes(1);
   });
 });
+
