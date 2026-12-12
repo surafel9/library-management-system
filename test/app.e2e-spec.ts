@@ -27,3 +27,17 @@ describe('AppController (e2e)', () => {
     await app.close();
   });
 });
+
+  it('/borrow-requests (POST) rejects unauthenticated requests', () => {
+    return request(app.getHttpServer())
+      .post('/borrow-requests')
+      .send({ bookId: 1 })
+      .expect(401);
+  });
+
+  it('/bookings (POST) rejects unauthenticated requests', () => {
+    return request(app.getHttpServer())
+      .post('/bookings')
+      .send({ spaceId: 1, date: '2026-06-01', startTime: '10:00', endTime: '11:00' })
+      .expect(401);
+  });
