@@ -53,8 +53,4 @@ npm test
 ### Library Catalog
 ![Library Catalog](docs/screenshots/catalog.png)
 
-### Sign In
-![Sign In](docs/screenshots/login.png)
 
-### Reading List
-![Reading List](docs/screenshots/reading-list.png)
